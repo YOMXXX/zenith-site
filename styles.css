@@ -268,6 +268,20 @@ footer strong { color: var(--ink); margin-right: 0.5rem; }
   50% { filter: brightness(1.15); }
 }
 
+.pill[data-state="thinking"],
+.pill.thinking { background: #7eb8a8; box-shadow: 0 0 10px rgba(126,184,168,0.7); }
+.pill[data-state="tool"],
+.pill.tool { background: #8ab4f8; box-shadow: 0 0 10px rgba(138,180,248,0.7); }
+.pill[data-state="done"],
+.pill.done { background: #93a0b0; box-shadow: none; }
+.pill[data-state="wait"],
+.pill.wait { background: #d4a373; box-shadow: 0 0 10px rgba(212,163,115,0.7); }
+
+@media (prefers-reduced-motion: reduce) {
+  .notch { animation: none; }
+  .notch-stage { animation: none; }
+}
+
 @media (max-width: 800px) {
   .feature-grid, .price-cards { grid-template-columns: 1fr; }
   .top { flex-direction: column; align-items: flex-start; gap: 0.75rem; }

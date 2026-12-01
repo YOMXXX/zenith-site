@@ -29,7 +29,14 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     document.documentElement.dataset.motion = reduced ? "reduce" : "ok";
-    // Stages wired in later tasks via data-demo attributes
     window.ZenithDemo = { cycleNotch, reduced };
+
+    const hero = document.querySelector('[data-demo="hero"] [data-notch]');
+    cycleNotch(hero, [
+      { text: "Cursor · 思考中", state: "thinking" },
+      { text: "Cursor · 跑工具", state: "tool" },
+      { text: "WorkBuddy · 完成", state: "done" },
+      { text: "WorkBuddy · 等你审批", state: "wait" },
+    ], 2400);
   });
 })();
