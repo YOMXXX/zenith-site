@@ -1,0 +1,23 @@
+name: 一般建议 / 反馈
+description: 体验建议、文案、定价或其他想法
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: 你的反馈
+      placeholder: 想说什么都可以。
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 相关方面
+      options:
+        - 产品体验
+        - 定价 / 订阅
+        - 介绍页 / 文档
+        - 其他
+    validations:
+      required: true

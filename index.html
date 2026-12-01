@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zenith — Agent 状态，尽在顶端</title>
+  <meta name="description" content="Zenith 把 Cursor、WorkBuddy、DeepSeek 等 Agent 的状态放到 Mac 刘海：观测、提醒，以及 WorkBuddy 刘海审批。¥8/月起，含 7 天免费试用。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="top">
+    <a class="brand" href="./">Zenith</a>
+    <nav>
+      <a href="#features">功能</a>
+      <a href="#pricing">定价</a>
+      <a href="#faq">FAQ</a>
+      <a class="ghost" href="https://github.com/YOMXXX/zenith-site/issues/new/choose">反馈</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">macOS 26 · Mac App Store</p>
+      <h1>Zenith</h1>
+      <p class="lede">Agent 状态，尽在顶端。在刘海一眼看到 Cursor / WorkBuddy / DeepSeek 在忙什么，需要你时立刻提醒。</p>
+      <div class="cta">
+        <a class="btn primary" id="mas-link" href="https://apps.apple.com/app/zenith">Mac App Store 下载</a>
+        <a class="btn secondary" href="https://github.com/YOMXXX/zenith-site/issues/new/choose">反馈 / 提 Issue</a>
+      </div>
+      <p class="fine">需要 macOS 26 或更高版本 · 含 7 天免费试用</p>
+    </section>
+
+    <section class="visual" aria-label="产品示意">
+      <div class="notch-stage">
+        <div class="menu-bar"></div>
+        <div class="notch">
+          <div class="pill running"></div>
+          <span>WorkBuddy · 等你审批</span>
+          <div class="pill wait"></div>
+        </div>
+        <div class="desktop-glow"></div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>一件事：让 Agent 别躲在窗口后面</h2>
+      <p class="section-lede">不为仪表盘堆砌信息。只在顶端给你现在真正需要的状态。</p>
+      <div class="feature-grid">
+        <article>
+          <h3>实时观测</h3>
+          <p>汇总 Cursor、WorkBuddy、DeepSeek 会话：思考中、跑工具、完成或卡住，一目了然。</p>
+        </article>
+        <article>
+          <h3>刘海审批</h3>
+          <p>WorkBuddy 的工具调用可在刘海直接允许 / 拒绝，少切一次窗口。</p>
+        </article>
+        <article>
+          <h3>一键跳回</h3>
+          <p>点一下回到对应 Agent 会话。提醒可在前台静默，专注不被打扰。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <h2>简单定价</h2>
+      <p class="section-lede">本地优先。订阅只为解锁 Hook、刘海审批与实时 Bridge。</p>
+      <div class="price-cards">
+        <div class="price">
+          <h3>月订</h3>
+          <p class="amount">¥8<span>/月</span></p>
+          <p>含 7 天免费试用，可随时取消。</p>
+        </div>
+        <div class="price highlight">
+          <h3>年订</h3>
+          <p class="amount">¥68<span>/年</span></p>
+          <p>约 ¥5.7/月，同样含 7 天试用。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>常见问题</h2>
+      <details>
+        <summary>会上传我的代码或对话吗？</summary>
+        <p>不会。Zenith 在本地读取 Agent 状态；订阅支付由 Apple 处理。</p>
+      </details>
+      <details>
+        <summary>如何取消订阅？</summary>
+        <p>系统设置 → Apple ID → 订阅，找到 Zenith 即可取消。取消后当前周期仍可用至结束。</p>
+      </details>
+      <details>
+        <summary>遇到 Bug 或想要新功能？</summary>
+        <p>请到 <a href="https://github.com/YOMXXX/zenith-site/issues/new/choose">GitHub Issues</a> 提交。我们用 Issue 快速收集与迭代。</p>
+      </details>
+      <details>
+        <summary>源码开源吗？</summary>
+        <p>应用源码不公开。本仓库仅承载官网与反馈。</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Zenith</strong>
+      <span>Agent 状态，尽在顶端</span>
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html">隐私政策</a>
+      <a href="terms.html">使用条款</a>
+      <a href="https://github.com/YOMXXX/zenith-site/issues/new/choose">反馈</a>
+    </div>
+  </footer>
+</body>
+</html>
