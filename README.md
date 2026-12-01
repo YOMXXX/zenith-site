@@ -7,11 +7,13 @@ Zenith 产品介绍页与用户反馈入口。**不含应用源码。**
 
 ## 本地预览
 
-直接打开 `index.html`，或：
+建议用静态服务器（动效脚本依赖同源加载）：
 
 ```bash
 python3 -m http.server 8080
 ```
+
+也可直接打开 `index.html`；若浏览器拦截本地脚本，请改用上面的方式。
 
 ## GitHub Pages
 

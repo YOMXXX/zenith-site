@@ -38,5 +38,17 @@
       { text: "WorkBuddy · 完成", state: "done" },
       { text: "WorkBuddy · 等你审批", state: "wait" },
     ], 2400);
+
+    const observe = document.querySelector('[data-demo="observe"] [data-notch]');
+    cycleNotch(observe, [
+      { text: "Cursor · 思考中", state: "thinking" },
+      { text: "WorkBuddy · 跑工具", state: "tool" },
+      { text: "DeepSeek · 完成", state: "done" },
+    ], 2200);
+
+    const jumpStage = document.querySelector('[data-demo="jump"]');
+    if (jumpStage) {
+      jumpStage.dataset.active = "true";
+    }
   });
 })();

@@ -15,7 +15,8 @@
   <header class="top">
     <a class="brand" href="./">Zenith</a>
     <nav>
-      <a href="#features">功能</a>
+      <a href="#compare">对比</a>
+      <a href="#scenes">场景</a>
       <a href="#pricing">定价</a>
       <a href="#faq">FAQ</a>
       <a class="ghost" href="https://github.com/YOMXXX/zenith-site/issues/new/choose">反馈</a>
@@ -45,23 +46,100 @@
       </div>
     </section>
 
-    <section id="features" class="features">
-      <h2>一件事：让 Agent 别躲在窗口后面</h2>
-      <p class="section-lede">不为仪表盘堆砌信息。只在顶端给你现在真正需要的状态。</p>
-      <div class="feature-grid">
-        <article>
-          <h3>实时观测</h3>
-          <p>汇总 Cursor、WorkBuddy、DeepSeek 会话：思考中、跑工具、完成或卡住，一目了然。</p>
+    <section id="compare" class="compare">
+      <h2>别再切窗口找 Agent</h2>
+      <p class="section-lede">同一条状态，两种找法。Zenith 把它放在你已经会看的顶端。</p>
+      <div class="compare-grid">
+        <article class="compare-card without" aria-label="没有 Zenith">
+          <h3>没有 Zenith</h3>
+          <p>在 Cursor、终端、浏览器之间来回切，生怕错过一次审批或失败。</p>
+          <div class="compare-stage" aria-hidden="true">
+            <div class="win w1"></div>
+            <div class="win w2"></div>
+            <div class="win w3 active"></div>
+            <span class="compare-hint">切窗口中…</span>
+          </div>
         </article>
-        <article>
-          <h3>刘海审批</h3>
-          <p>WorkBuddy 的工具调用可在刘海直接允许 / 拒绝，少切一次窗口。</p>
-        </article>
-        <article>
-          <h3>一键跳回</h3>
-          <p>点一下回到对应 Agent 会话。提醒可在前台静默，专注不被打扰。</p>
+        <article class="compare-card with" aria-label="有 Zenith">
+          <h3>有 Zenith</h3>
+          <p>刘海实时显示谁在忙、谁在等你；视线不用离开当前工作。</p>
+          <div class="compare-stage notchish" aria-hidden="true">
+            <div class="mini-notch">
+              <span class="dot wait"></span>
+              <span>WorkBuddy · 等你审批</span>
+            </div>
+          </div>
         </article>
       </div>
+    </section>
+
+    <section id="scenes" class="scenes">
+      <h2>三件事，都在顶端完成</h2>
+      <p class="section-lede">不为仪表盘堆砌信息。只在刘海给你现在真正需要的状态。</p>
+
+      <article class="scene">
+        <div class="scene-copy">
+          <h3>实时观测</h3>
+          <p>汇总 Cursor、WorkBuddy、DeepSeek 会话：思考中、跑工具、完成或卡住，一目了然。</p>
+        </div>
+        <div class="notch-stage scene-stage" data-demo="observe" aria-label="观测示意">
+          <div class="menu-bar" aria-hidden="true"></div>
+          <div class="notch" data-notch>
+            <div class="pill" data-notch-pill data-state="thinking"></div>
+            <span data-notch-label>Cursor · 思考中</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="scene">
+        <div class="scene-copy">
+          <h3>刘海审批</h3>
+          <p>WorkBuddy 的工具调用可在刘海直接允许 / 拒绝，少切一次窗口。</p>
+        </div>
+        <div class="notch-stage scene-stage approval" data-demo="approve" aria-label="审批示意">
+          <div class="menu-bar" aria-hidden="true"></div>
+          <div class="notch wide" data-notch>
+            <div class="pill" data-notch-pill data-state="wait"></div>
+            <span data-notch-label>写入文件？</span>
+            <span class="chip ok" aria-hidden="true">允许</span>
+            <span class="chip no" aria-hidden="true">拒绝</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="scene">
+        <div class="scene-copy">
+          <h3>一键跳回</h3>
+          <p>点一下回到对应 Agent 会话。提醒可在前台静默，专注不被打扰。</p>
+        </div>
+        <div class="notch-stage scene-stage jump" data-demo="jump" aria-label="跳回示意">
+          <div class="menu-bar" aria-hidden="true"></div>
+          <div class="notch" data-notch>
+            <div class="pill" data-notch-pill data-state="done"></div>
+            <span data-notch-label>DeepSeek · 完成 · 点我跳回</span>
+          </div>
+          <div class="focus-card" aria-hidden="true">DeepSeek 会话</div>
+        </div>
+      </article>
+    </section>
+
+    <section id="agents" class="agents">
+      <h2>支持的 Agent</h2>
+      <p class="section-lede">本地读取状态。不为仪表盘堆信息，只露出你此刻需要的那一眼。</p>
+      <ul class="agent-list">
+        <li>
+          <strong>Cursor</strong>
+          <span>会话状态观测</span>
+        </li>
+        <li>
+          <strong>WorkBuddy</strong>
+          <span>观测 + 刘海审批</span>
+        </li>
+        <li>
+          <strong>DeepSeek</strong>
+          <span>会话状态观测</span>
+        </li>
+      </ul>
     </section>
 
     <section id="pricing" class="pricing">
@@ -98,6 +176,10 @@
       <details>
         <summary>源码开源吗？</summary>
         <p>应用源码不公开。本仓库仅承载官网与反馈。</p>
+      </details>
+      <details>
+        <summary>系统要求是什么？</summary>
+        <p>需要 macOS 26 或更高版本。从 Mac App Store 安装并登录 Apple ID 以管理订阅。</p>
       </details>
     </section>
   </main>
